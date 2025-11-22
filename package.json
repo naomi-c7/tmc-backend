@@ -1,0 +1,26 @@
+{
+  "name": "tmc-backend",
+  "version": "1.0.0",
+  "description": "TMC Campus Guide backend with MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR-USERNAME/tmc-backend.git"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
